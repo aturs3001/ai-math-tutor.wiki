@@ -664,6 +664,6 @@ Please open an issue on GitHub with:
 
 ---
 
-*Last updated: December 2024*
+*Last updated: December 2025*
 
 *CSCI 250 Final Project - AI Math Tutor - Aric Hurkman*
