@@ -113,7 +113,7 @@ Welcome to the **AI Math Tutor** wiki! This comprehensive guide covers everythin
 | **Student** | Aric Hurkman |
 | **Course** | CSCI 250 |
 | **Professor** | Gheni Abla |
-| **AI Model** | Google Gemini 2.0 Flash |
+| **AI Model** | Current Google Gemini |
 | **License** | Educational Use |
 
 ### Problem Statement
@@ -128,7 +128,6 @@ Many students struggle with solving math problems and understanding fundamental 
 Input math problems from various domains and receive detailed step-by-step solutions with explanations.
 
 - **Text Input**: Type any math problem directly
-- **File Upload**: Upload images (PNG, JPG, JPEG, GIF, WEBP), PDFs, or Word documents (DOCX)
 - **Math Symbol Palette**: Interactive palette for inserting mathematical symbols
 - **LaTeX Rendering**: Beautiful mathematical notation via KaTeX
 
@@ -234,14 +233,6 @@ http://localhost:5000
 5. Click **"Solve Problem"**
 6. View the step-by-step solution
 
-#### File Upload Method
-1. Click the **"Solver"** tab
-2. Select **"Upload File"** mode
-3. Drag & drop or browse to select a file
-4. Optionally add additional context
-5. Click **"Analyze & Solve"**
-6. View the detected problem and solution
-
 **Supported File Types:**
 | Category | Extensions |
 |----------|------------|
@@ -301,7 +292,6 @@ Returns server status and available features.
   "message": "AI Math Tutor server is running",
   "model": "Google Gemini 2.0 Flash",
   "features": {
-    "file_upload": true,
     "study_mode": true,
     "supported_formats": ["png", "jpg", "pdf", "docx", ...]
   }
