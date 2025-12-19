@@ -25,7 +25,7 @@ Field | Details
 Student | Aric Hurkman
 Course | CSCI 250
 Professor | Gheni Abla
-AI Model | Google Gemini 2.0 Flash
+AI Model | Current Google Gemini
 License | Educational Use
 
 
